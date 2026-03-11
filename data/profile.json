@@ -1,0 +1,22 @@
+{
+  "name": "Pavila",
+  "title": "MCA Student",
+  "skills": [
+    "Java",
+    "Python",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Machine Learning"
+  ],
+  "projects": [
+    {
+      "name": "Retail Billing System",
+      "description": "System for generating bills and emailing customers."
+    },
+    {
+      "name": "Skin Disease Detection",
+      "description": "CNN based system to detect skin diseases."
+    }
+  ]
+}

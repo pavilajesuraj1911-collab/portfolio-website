@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projects - Pavila Jose</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+
+<header>
+    <h2 class="logo">Pavila</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a class="active">Projects</a>
+        <a href="awards.html">Awards</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="resume.html">Resume</a>
+    </nav>
+</header>
+
+<section class="page">
+    <h1 class="page-title">Projects</h1>
+
+    <div class="project-card" onclick="openProject('skin')">
+        <h3>Skin Cancer Detection using CNN</h3>
+        <p>Deep learning-based melanoma detection system.</p>
+    </div>
+
+    <div class="project-card" onclick="openProject('billing')">
+        <h3>Retail Billing System</h3>
+        <p>Invoice generation & email automation system.</p>
+    </div>
+
+    <div class="project-card" onclick="openProject('clinic')">
+        <h3>Viva Clinic Website</h3>
+        <p>Responsive clinic website with appointment booking.</p>
+    </div>
+
+</section>
+
+<!-- PROJECT REPORT MODAL -->
+<div id="projectModal" class="modal">
+    <div class="modal-box large-modal">
+
+        <span class="close" onclick="closeProject()">×</span>
+
+        <div id="projectContent"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<footer>
+© 2026 Pavila Jose J | All Rights Reserved.
+</footer>
+
+</body>
+</html>

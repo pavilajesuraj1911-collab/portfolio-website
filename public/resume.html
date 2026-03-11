@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume - Pavila Jose</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inner-page">
+<header>
+    <h2 class="logo">Pavila</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="awards.html">Awards</a>
+        <a class="active">Certificates</a>
+        <a href="resume.html">Resume</a>
+    </nav>
+</header>
+<header>
+    <h2 class="logo">Pavila Jose J</h2>
+</header>
+
+<section class="resume-section">
+
+    <h1 class="section-title">Professional Resume</h1>
+
+    <p class="resume-intro">
+        I am an MCA student passionate about Data Analytics,
+        Web Development, and Artificial Intelligence.
+        My resume highlights my academic journey, technical skills,
+        leadership experience, and project contributions.
+    </p>
+
+    <!-- Resume Preview -->
+    <div class="resume-preview">
+        <iframe src="resume.pdf" class="resume-frame"></iframe>
+    </div>
+
+    <!-- Download Button -->
+    <div class="download-area">
+        <a href="resume.pdf" download class="btn">⬇ Download Resume</a>
+    </div>
+
+    <!-- Visitor Form -->
+    <div class="visitor-box">
+
+        <h2>Before You Leave 👋</h2>
+        <p>Please share your basic details.</p>
+
+        <form id="visitorForm">
+            <input type="text" id="vname" placeholder="Your Name" required>
+            <input type="email" id="vemail" placeholder="Your Email" required>
+            <input type="text" id="vrole" placeholder="Your Role / Profession" required>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+
+        <p id="thankMsg" class="thank-msg"></p>
+
+    </div>
+
+</section>
+
+<footer>
+© 2026 Pavila Jose J | All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+document.getElementById("visitorForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const name = document.getElementById("vname").value;
+
+    document.getElementById("thankMsg").innerHTML =
+        "Thank you <b>" + name + "</b> for visiting my personal webpage! 😊";
+
+    document.getElementById("visitorForm").reset();
+});
+</script>
+
+</body>
+</html>
